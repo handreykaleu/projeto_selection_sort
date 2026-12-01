@@ -14,3 +14,6 @@ experimento
 
 # Python
 __pycache__/
+
+# configuracoes do VS Code
+.vscode/

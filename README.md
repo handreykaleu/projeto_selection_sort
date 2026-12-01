@@ -1,9 +1,11 @@
 # projeto_selection_sort
 
-Projeto prático de Complexidade de Algoritmos (2026.2), tema 2: **Selection Sort**.
+Projeto da disciplina de Complexidade de Algoritmos, tema 2: **Selection Sort**.
 
-Grupo: Handrey Kaleu Matias Souza de Carvalho, Alex Dantas de Oliveira e Silva,
-Rafael Luna de Souza e Francisco Serafim da Silva.
+Grupo: Handrey Kaleu Matias Souza de Carvalho, 
+Alex Dantas de Oliveira e Silva,
+Rafael Luna de Souza e 
+Francisco Serafim da Silva.
 
 ## Versão 0 (ponto de partida)
 

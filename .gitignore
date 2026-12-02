@@ -1,0 +1,19 @@
+# executaveis gerados pelo make
+teste_equivalencia
+contador
+experimento
+*.exe
+*.o
+*.s
+
+# saidas geradas na raiz ao rodar make resultados.csv / make graficos / grafico_theta.py
+# (os resultados oficiais ficam em O0/, O2/ e graficos_theta/)
+/resultados.csv
+/ganho_total.txt
+/*.png
+
+# Python
+__pycache__/
+
+# configuracoes do VS Code
+.vscode/

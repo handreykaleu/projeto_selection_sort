@@ -1,0 +1,2 @@
+aleatorio: n=20000  v0=553.86 ms  v6=77.15 ms  ganho=7.18x  (teoria: f0/f6 = 3.12x)
+decrescente: n=20000  v0=554.57 ms  v6=73.43 ms  ganho=7.55x  (teoria: f0/f6 = 3.12x)
